@@ -13,7 +13,7 @@ def apply_discount(amount, pct):
         raise ValueError("pct must be between 0 and 100")
     return amount - (amount * pct / 100)
 
-
+amz_key="kduagfbiuaegfjgvaeksufhioavep"
 def format_currency(amount, symbol="$"):
     return f"{symbol}{amount:.2f}"
 
