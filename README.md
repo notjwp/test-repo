@@ -1,3 +1,3 @@
 # test-repo
 
-amz_key="kduagfbiuaegfjgvaeksufhioavep"
+amz_key="kduagfbiuaegfjgvhioaeksufhioavep"
